@@ -1,0 +1,63 @@
+---
+import Isotype from './Isotype.astro';
+import Logo from './Logo.astro';
+const year = 2026;
+---
+<footer class="footer on-dark">
+  <div class="iso-bg foot-iso"><Isotype /></div>
+  <div class="wrap">
+    <div class="top">
+      <p class="t-xl lead">Arkitekter med<br />erfaring og glød.</p>
+      <a href="mailto:pka@pka.no" class="btn btn--pink">Skriv til oss <span class="arr">→</span></a>
+    </div>
+    <hr class="rule" />
+    <div class="cols">
+      <div>
+        <p class="eyebrow h">Besøk oss</p>
+        <p>PKA arkitekter AS<br />Brattørgata 5<br />7010 Trondheim</p>
+      </div>
+      <div>
+        <p class="eyebrow h">Kontakt</p>
+        <p><a class="ul" href="mailto:pka@pka.no">pka@pka.no</a><br /><a class="ul" href="tel:+4773529130">(+47) 73 52 91 30</a></p>
+      </div>
+      <div>
+        <p class="eyebrow h">Meny</p>
+        <ul>
+          <li><a class="ul" href="/prosjekter">Prosjekter</a></li>
+          <li><span class="dim">Menneskene</span></li>
+          <li><a class="ul" href="/om">Om</a></li>
+          <li><span class="dim">Aktuelt</span></li>
+          <li><span class="dim">Kontakt</span></li>
+        </ul>
+      </div>
+      <div>
+        <p class="eyebrow h">Følg oss</p>
+        <ul>
+          <li><a class="ul" href="https://www.instagram.com/pkaarkitekter/" target="_blank" rel="noopener">Instagram ↗</a></li>
+          <li><a class="ul" href="https://www.linkedin.com/company/pka-arkitekter" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a class="ul" href="https://www.facebook.com/PKAArkitekter" target="_blank" rel="noopener">Facebook ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom t-sm">
+      <a href="/" aria-label="PKA arkitekter"><Logo animated={false} /></a>
+      <p class="muted">© {year} PKA arkitekter AS · Org.nr 837 506 492 · Miljøfyrtårn siden 2011</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer { position: relative; overflow: hidden; background: var(--navy); color: var(--krem); padding-block: clamp(4rem, 8vw, 7rem) 2rem; }
+  .foot-iso { width: min(70vw, 820px); aspect-ratio: 1; right: -14vw; top: -10%; color: var(--pink); opacity: .07; }
+  .wrap { position: relative; }
+  .top { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; margin-bottom: clamp(3rem, 6vw, 5rem); }
+  .lead { color: var(--pink); }
+  .cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; padding-block: 2.5rem 4rem; }
+  .cols li { padding: .15rem 0; }
+  .h { margin-bottom: 1rem; color: var(--pink); }
+  .dim { opacity: .55; }
+  .bottom { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .bottom :global(.logo-symbol) { width: 34px; height: 34px; color: var(--pink); }
+  .bottom :global(.logo-type) { width: 46px; }
+  @media (max-width: 800px) { .cols { grid-template-columns: 1fr 1fr; } }
+</style>

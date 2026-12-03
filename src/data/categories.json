@@ -1,0 +1,47 @@
+[
+ {
+  "slug": "regulering",
+  "name": "Regulering og mulighetsstudier",
+  "count": 12
+ },
+ {
+  "slug": "bolig",
+  "name": "Bolig",
+  "count": 15
+ },
+ {
+  "slug": "helse",
+  "name": "Helse",
+  "count": 16
+ },
+ {
+  "slug": "undervisning",
+  "name": "Forskning og undervisning",
+  "count": 12
+ },
+ {
+  "slug": "naering",
+  "name": "Næring og kontor",
+  "count": 24
+ },
+ {
+  "slug": "kultur",
+  "name": "Kultur og idrett",
+  "count": 9
+ },
+ {
+  "slug": "interior",
+  "name": "Interiør",
+  "count": 19
+ },
+ {
+  "slug": "infrastruktur",
+  "name": "Bru og infrastruktur",
+  "count": 2
+ },
+ {
+  "slug": "transformasjon",
+  "name": "Transformasjon og ombruk",
+  "count": 13
+ }
+]

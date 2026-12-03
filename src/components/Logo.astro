@@ -1,0 +1,22 @@
+---
+interface Props { animated?: boolean; id?: string }
+const { animated = true, id = 'logo-symbol' } = Astro.props;
+import Isotype from './Isotype.astro';
+---
+<span class="logo" aria-hidden="true">
+  <span class="logo-symbol" id={animated ? id : undefined} data-lottie={animated ? '/lottie/symbol.json' : undefined}>
+    {!animated && <Isotype />}
+  </span>
+  <svg class="logo-type" viewBox="0 0 223 80" xmlns="http://www.w3.org/2000/svg">
+    <path d="M57.5001 27.4C57.5001 43.2999 48.3001 53.5 29.5001 53.5H16.0001V79.8H0.600098V0.699951H29.4001C48.2001 0.699951 57.5001 11.4 57.5001 27.4ZM42.5001 27.2C42.5001 20.4 38.2001 14.8 30.3001 14.8H16.0001V39.4H30.2001C38.2001 39.4 42.5001 34 42.5001 27.2Z"/>
+    <path d="M139 0.699951H122.5L102.7 33.4H91.5999V0.699951H76.3999V79.9H91.5999V47.2H102.6L122.4 79.9H139V75.2L116.5 40.2999L139 5.39995V0.699951Z"/>
+    <path d="M222.2 75.3L196.5 0.800049H178.4L152.6 75.4V80H167.5L173.3 62.8H201.6L207.4 80H222.3V75.3H222.2ZM177.9 48.9001L187.4 20.6L196.9 48.9001H177.9Z"/>
+  </svg>
+</span>
+<style>
+  .logo { display: inline-flex; align-items: center; gap: .55rem; color: currentColor; }
+  .logo-symbol { width: 44px; height: 44px; display: block; flex: none; }
+  .logo-symbol :global(svg) { width: 100% !important; height: 100% !important; }
+  .logo-symbol :global(svg path) { stroke: currentColor !important; }
+  .logo-type { width: 58px; height: auto; fill: currentColor; }
+</style>

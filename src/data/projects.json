@@ -1,0 +1,1108 @@
+[
+ {
+  "url": "https://pka.no/høyset-helse-og-velferdssenter",
+  "slug": "hoyset-helse-og-velferdssenter",
+  "name": "Høyset helse- og velferdssenter",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Høyset-HVS/_1200x800_crop_center-center_100_line/DSD1555_WEB.jpg",
+  "img": "/img/prosjekter/hoyset-helse-og-velferdssenter.webp",
+  "cats": [
+   "helse",
+   "interior"
+  ],
+  "w": 3000,
+  "h": 2000
+ },
+ {
+  "url": "https://pka.no/surnadal-helsehus",
+  "slug": "surnadal-helsehus",
+  "name": "Surnadal Helsehus",
+  "place": "Surnadal",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Surnadal-Helsehus/_1200x675_crop_center-center_100_line/29172/Torg_1.jpg",
+  "img": "/img/prosjekter/surnadal-helsehus.webp",
+  "cats": [
+   "regulering",
+   "helse"
+  ],
+  "w": 2560,
+  "h": 1440
+ },
+ {
+  "url": "https://pka.no/finnsnes-barneskole-og-flerbrukshall",
+  "slug": "finnsnes-barneskole-og-flerbrukshall",
+  "name": "Finnsnes barneskole og flerbrukshall",
+  "place": "Finnsnes",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Finnsnes-skole-og-flerbrukshall/_1200x801_crop_center-center_100_line/Finnsnes-Barneskole_Ute_33.jpg",
+  "img": "/img/prosjekter/finnsnes-barneskole-og-flerbrukshall.webp",
+  "cats": [
+   "interior",
+   "kultur",
+   "undervisning"
+  ],
+  "w": 4240,
+  "h": 2832
+ },
+ {
+  "url": "https://pka.no/ladehammerveien-4-6",
+  "slug": "ladehammerveien-4-6",
+  "name": "Ladehammerveien 4-6",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Ladehammeren/Nye-oppdaterte-per-nov-2026/_1200x899_crop_center-center_100_line/283422_Midterste-punkt-10_09.jpg",
+  "img": "/img/prosjekter/ladehammerveien-4-6.webp",
+  "cats": [
+   "bolig",
+   "regulering"
+  ],
+  "w": 5163,
+  "h": 3872
+ },
+ {
+  "url": "https://pka.no/fridheimkvartalet",
+  "slug": "fridheimkvartalet",
+  "name": "Fridheimkvartalet",
+  "place": "Lade, Trondheim",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Fridheimkvartalet/_1200x675_crop_center-center_100_line/Luftfoto-AXO.jpg",
+  "img": "/img/prosjekter/fridheimkvartalet.webp",
+  "cats": [
+   "regulering"
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ {
+  "url": "https://pka.no/gamle-norrøna-hotell",
+  "slug": "gamle-norrona-hotell",
+  "name": "Gamle Norrøna Hotell",
+  "place": "Bodø",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Norrøna-Bodø/_992x746_crop_center-center_100_line/25508/Norrøna-eksteriør-fra-gatekryss.jpg",
+  "img": "/img/prosjekter/gamle-norrona-hotell.webp",
+  "cats": [
+   "bolig",
+   "transformasjon"
+  ],
+  "w": 1025,
+  "h": 771
+ },
+ {
+  "url": "https://pka.no/stjørdal-stasjon",
+  "slug": "stjordal-stasjon",
+  "name": "Stjørdal Stasjon",
+  "place": "Stjørdal",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Stjørdal-Stasjon/_1200x671_crop_center-center_100_line/Fasade-1.jpg",
+  "img": "/img/prosjekter/stjordal-stasjon.webp",
+  "cats": [
+   "naering",
+   "transformasjon"
+  ],
+  "w": 2144,
+  "h": 1200
+ },
+ {
+  "url": "https://pka.no/marienborg-det-gamle-maler-og-snekkerverkstedet",
+  "slug": "marienborg-det-gamle-maler-og-snekkerverkstedet",
+  "name": "Marienborg - Det gamle \"Maler- og snekkerverkstedet\"",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/_1200x800_crop_center-center_100_line/P1013458.jpg",
+  "img": "/img/prosjekter/marienborg-det-gamle-maler-og-snekkerverkstedet.webp",
+  "cats": [
+   "interior",
+   "naering",
+   "transformasjon"
+  ],
+  "w": 6000,
+  "h": 4000
+ },
+ {
+  "url": "https://pka.no/nordskogen-skole",
+  "slug": "nordskogen-skole",
+  "name": "Nordskogen skole",
+  "place": "Redaktør Thommessens gate 8, Horten",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Nordskogen-skole/_1200x637_crop_center-center_100_line/IMG_7406-copy.jpg",
+  "img": "/img/prosjekter/nordskogen-skole.webp",
+  "cats": [
+   "interior",
+   "undervisning"
+  ],
+  "w": 4032,
+  "h": 2141
+ },
+ {
+  "url": "https://pka.no/nytt-barne-og-ungdomssjukehus-haukeland",
+  "slug": "nytt-barne-og-ungdomssjukehus-haukeland",
+  "name": "Nytt barne- og ungdomssjukehus Haukeland",
+  "place": "Bergen",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/BUS/_1200x800_crop_center-center_100_line/BUS.I.Bergen.29.jpg",
+  "img": "/img/prosjekter/nytt-barne-og-ungdomssjukehus-haukeland.webp",
+  "cats": [
+   "helse"
+  ],
+  "w": 2448,
+  "h": 1633
+ },
+ {
+  "url": "https://pka.no/stjørdal-helsehus",
+  "slug": "stjordal-helsehus",
+  "name": "Stjørdal Helsehus",
+  "place": "Stjørdal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Stjørdal-Helsehus/_1200x1200_crop_center-center_100_line/Helsehus_Stjørdal-11.jpg",
+  "img": "/img/prosjekter/stjordal-helsehus.webp",
+  "cats": [
+   "helse"
+  ],
+  "w": 3399,
+  "h": 3399
+ },
+ {
+  "url": "https://pka.no/framsenteret",
+  "slug": "framsenteret",
+  "name": "Framsenteret",
+  "place": "Tromsø",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Framsenteret/_1200x800_crop_center-center_100_line/DSC1614.jpg",
+  "img": "/img/prosjekter/framsenteret.webp",
+  "cats": [
+   "interior",
+   "transformasjon",
+   "undervisning"
+  ],
+  "w": 3000,
+  "h": 2001
+ },
+ {
+  "url": "https://pka.no/unn-tromsø-a-fløy",
+  "slug": "unn-tromso-a-floy",
+  "name": "UNN Tromsø - A-fløy",
+  "place": "Tromsø",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/UNN-A-Fløy/_1200x848_crop_center-center_100_line/UNN-Perspektiv.jpg",
+  "img": "/img/prosjekter/unn-tromso-a-floy.webp",
+  "cats": [
+   "helse"
+  ],
+  "w": 3360,
+  "h": 2376
+ },
+ {
+  "url": "https://pka.no/uit-biologibygget",
+  "slug": "uit-biologibygget",
+  "name": "UIT Biologibygget",
+  "place": "Tromsø",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/UiT-Biologi/_1200x1028_crop_center-center_100_line/13605/DSC1781-Pano.jpg",
+  "img": "/img/prosjekter/uit-biologibygget.webp",
+  "cats": [
+   "undervisning"
+  ],
+  "w": 3285,
+  "h": 2815
+ },
+ {
+  "url": "https://pka.no/trondheim-sentralstasjon",
+  "slug": "trondheim-sentralstasjon",
+  "name": "Trondheim Sentralstasjon",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Trondheim-sentralstasjon/_1200x801_crop_center-center_100_line/fra-jernbanebrua.jpg",
+  "img": "/img/prosjekter/trondheim-sentralstasjon.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 3310,
+  "h": 2210
+ },
+ {
+  "url": "https://pka.no/mathallen",
+  "slug": "mathallen",
+  "name": "Mathallen",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Mathallen/_1200x799_crop_center-center_100_line/609/1020555.jpg",
+  "img": "/img/prosjekter/mathallen.webp",
+  "cats": [
+   "interior",
+   "naering",
+   "transformasjon"
+  ],
+  "w": 1772,
+  "h": 1181
+ },
+ {
+  "url": "https://pka.no/1902-bygget",
+  "slug": "1902-bygget",
+  "name": "1902-bygget",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/1902-bygget/_1200x800_crop_center-center_100_line/1902ByggetHovedinngang.jpg",
+  "img": "/img/prosjekter/1902-bygget.webp",
+  "cats": [
+   "helse",
+   "interior",
+   "naering",
+   "transformasjon"
+  ],
+  "w": 2818,
+  "h": 1881
+ },
+ {
+  "url": "https://pka.no/1930-bygget",
+  "slug": "1930-bygget",
+  "name": "1930-bygget",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/1930-Bygget/_1200x800_crop_center-center_100_line/1902-1930bygget.jpg",
+  "img": "/img/prosjekter/1930-bygget.webp",
+  "cats": [
+   "helse",
+   "interior",
+   "naering",
+   "transformasjon"
+  ],
+  "w": 3680,
+  "h": 2456
+ },
+ {
+  "url": "https://pka.no/øvre-nyhavna",
+  "slug": "ovre-nyhavna",
+  "name": "Øvre Nyhavna",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/_1200x1200_crop_center-center_100_line/NYHAVN-ØVRE-20.jpg",
+  "img": "/img/prosjekter/ovre-nyhavna.webp",
+  "cats": [
+   "bolig"
+  ],
+  "w": 2382,
+  "h": 2382
+ },
+ {
+  "url": "https://pka.no/narvik-ungdomsskole",
+  "slug": "narvik-ungdomsskole",
+  "name": "Narvik Ungdomsskole",
+  "place": "Narvik",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Narvik-ungdomsskole/_1200x800_crop_center-center_100_line/Interiør-Lærerrom_2_1.jpg",
+  "img": "/img/prosjekter/narvik-ungdomsskole.webp",
+  "cats": [
+   "interior",
+   "undervisning"
+  ],
+  "w": 3000,
+  "h": 2000
+ },
+ {
+  "url": "https://pka.no/heimdal-atrium",
+  "slug": "heimdal-atrium",
+  "name": "Heimdal Atrium",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Heimdal-Atrium/_1200x798_crop_center-center_100_line/Heimdal-Atrium-8.jpg",
+  "img": "/img/prosjekter/heimdal-atrium.webp",
+  "cats": [
+   "bolig"
+  ],
+  "w": 3680,
+  "h": 2448
+ },
+ {
+  "url": "https://pka.no/statoil-rotvoll",
+  "slug": "statoil-rotvoll",
+  "name": "Statoil Rotvoll",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Statoil-Rotvoll/_1200x800_crop_center-center_100_line/PKA_Statoil_DSC0718.jpg",
+  "img": "/img/prosjekter/statoil-rotvoll.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 5616,
+  "h": 3744
+ },
+ {
+  "url": "https://pka.no/ørland-kultursenter",
+  "slug": "orland-kultursenter",
+  "name": "Ørland Kultursenter",
+  "place": "Brekstad",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Ørland-kultursenter/_1200x799_crop_center-center_100_line/1371/Kulturhus-på-ørland-3.jpg",
+  "img": "/img/prosjekter/orland-kultursenter.webp",
+  "cats": [
+   "kultur"
+  ],
+  "w": 1772,
+  "h": 1181
+ },
+ {
+  "url": "https://pka.no/verdal-bo-og-behandlingssenter",
+  "slug": "verdal-bo-og-behandlingssenter",
+  "name": "Verdal Bo- og Behandlingssenter",
+  "place": "Verdal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/_1200x703_crop_center-center_100_line/Verdal_Bo-og-Behandlingssenter-91.jpg",
+  "img": "/img/prosjekter/verdal-bo-og-behandlingssenter.webp",
+  "cats": [
+   "helse"
+  ],
+  "w": 3024,
+  "h": 1772
+ },
+ {
+  "url": "https://pka.no/verdal-bo-og-behandlingssenter-2",
+  "slug": "verdal-bo-og-behandlingssenter-2",
+  "name": "Verdal Bo- og Behandlingssenter - Interiør",
+  "place": "Verdal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/_1200x798_crop_center-center_100_line/Verdal_Bo-og-Behandlingssenter-16.jpg",
+  "img": "/img/prosjekter/verdal-bo-og-behandlingssenter-2.webp",
+  "cats": [
+   "interior"
+  ],
+  "w": 3024,
+  "h": 2012
+ },
+ {
+  "url": "https://pka.no/brattørkaia-17b",
+  "slug": "brattorkaia-17b",
+  "name": "Brattørkaia 17B",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Brattørkaia-17B/_1200x800_crop_center-center_100_line/Brattorkaia17bWeb1.jpg",
+  "img": "/img/prosjekter/brattorkaia-17b.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 1772,
+  "h": 1182
+ },
+ {
+  "url": "https://pka.no/klæbu-helse-og-velferdssenter",
+  "slug": "klaebu-helse-og-velferdssenter",
+  "name": "Klæbu Helse- og Velferdssenter",
+  "place": "Klæbu",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Klæbu-HVS/_1200x675_crop_center-center_100_line/HVS_Klæbu-23.jpg",
+  "img": "/img/prosjekter/klaebu-helse-og-velferdssenter.webp",
+  "cats": [
+   "helse",
+   "interior"
+  ],
+  "w": 3024,
+  "h": 1701
+ },
+ {
+  "url": "https://pka.no/politihuset",
+  "slug": "politihuset",
+  "name": "Politihuset",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Politihuset/_1200x1793_crop_center-center_100_line/POLITI_H.jpg",
+  "img": "/img/prosjekter/politihuset.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 2848,
+  "h": 4256
+ },
+ {
+  "url": "https://pka.no/sintef-horizon",
+  "slug": "sintef-horizon",
+  "name": "SINTEF Horizon",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/_1200x675_crop_center-center_100_line/Render_Sintef-Perspekiv-1.jpg",
+  "img": "/img/prosjekter/sintef-horizon.webp",
+  "cats": [
+   "transformasjon",
+   "undervisning"
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ {
+  "url": "https://pka.no/ørland-panorama",
+  "slug": "orland-panorama",
+  "name": "Ørland Panorama",
+  "place": "Brekstad",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/_1200x798_crop_center-center_100_line/Ørland-Kysthotell-5.jpg",
+  "img": "/img/prosjekter/orland-panorama.webp",
+  "cats": [
+   "bolig",
+   "naering"
+  ],
+  "w": 3024,
+  "h": 2012
+ },
+ {
+  "url": "https://pka.no/ringve-skole",
+  "slug": "ringve-skole",
+  "name": "Ringve Skole",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Ringve-skole/_1200x641_crop_center-center_100_line/Eksisterende-skole.jpg",
+  "img": "/img/prosjekter/ringve-skole.webp",
+  "cats": [
+   "transformasjon",
+   "undervisning"
+  ],
+  "w": 5705,
+  "h": 3050
+ },
+ {
+  "url": "https://pka.no/liljendal",
+  "slug": "liljendal",
+  "name": "Liljendal",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Liljendal/_1200x800_crop_center-center_100_line/Lilijendal-21.jpg",
+  "img": "/img/prosjekter/liljendal.webp",
+  "cats": [
+   "bolig"
+  ],
+  "w": 3680,
+  "h": 2456
+ },
+ {
+  "url": "https://pka.no/cecilienborg",
+  "slug": "cecilienborg",
+  "name": "Cecilienborg",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Cecilienborg/_1200x675_crop_center-center_100_line/Tverraske.jpg",
+  "img": "/img/prosjekter/cecilienborg.webp",
+  "cats": [
+   "regulering"
+  ],
+  "w": 3840,
+  "h": 2160
+ },
+ {
+  "url": "https://pka.no/alta-nærsykehus",
+  "slug": "alta-naersykehus",
+  "name": "Alta Nærsykehus",
+  "place": "Alta",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Alta-Nærsykehus/_1200x840_crop_center-center_100_line/20170201_vis_åsveien.jpg",
+  "img": "/img/prosjekter/alta-naersykehus.webp",
+  "cats": [
+   "helse"
+  ],
+  "w": 2500,
+  "h": 1750
+ },
+ {
+  "url": "https://pka.no/øvre-nyhavna-regulering",
+  "slug": "ovre-nyhavna-regulering",
+  "name": "Øvre Nyhavna - Regulering",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Øvre-Nyhavna-regulering/_1200x629_crop_center-center_100_line/Nyhavna-øvre-illustrasjon-A-liten-kopi.jpg",
+  "img": "/img/prosjekter/ovre-nyhavna-regulering.webp",
+  "cats": [
+   "regulering"
+  ],
+  "w": 4288,
+  "h": 2250
+ },
+ {
+  "url": "https://pka.no/reppe",
+  "slug": "reppe",
+  "name": "Reppe",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Reppe/_1200x763_crop_center-center_100_line/Reppe_samlet-sett-fra-Nord.jpg",
+  "img": "/img/prosjekter/reppe.webp",
+  "cats": [
+   "regulering"
+  ],
+  "w": 3115,
+  "h": 1983
+ },
+ {
+  "url": "https://pka.no/reina",
+  "slug": "reina",
+  "name": "Reina",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Reina/_1200x900_crop_center-center_100_line/exterior_strandvegen_drone.jpg",
+  "img": "/img/prosjekter/reina.webp",
+  "cats": [
+   "regulering"
+  ],
+  "w": 2000,
+  "h": 1500
+ },
+ {
+  "url": "https://pka.no/ringbanen",
+  "slug": "ringbanen",
+  "name": "Ringbanen",
+  "place": "Stjørdal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Ringbanen/_1200x673_crop_center-center_100_line/1550/Skjermbilde-2020-12-07-kl.-09.52.57-komprimert.jpg",
+  "img": "/img/prosjekter/ringbanen.webp",
+  "cats": [
+   "regulering"
+  ],
+  "w": 2668,
+  "h": 1498
+ },
+ {
+  "url": "https://pka.no/brattørkaia-15",
+  "slug": "brattorkaia-15",
+  "name": "Brattørkaia 15",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Brattørkaia-15/_1200x799_crop_center-center_100_line/Brattørkaia-15AB_-6-info.jpg",
+  "img": "/img/prosjekter/brattorkaia-15.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 1575,
+  "h": 1049
+ },
+ {
+  "url": "https://pka.no/olav-tryggvasons-gate-12",
+  "slug": "olav-tryggvasons-gate-12",
+  "name": "Olav Tryggvasons Gate 12",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Olav-Tryggvasons-12/_1200x799_crop_center-center_100_line/1671/eksterior1.jpg",
+  "img": "/img/prosjekter/olav-tryggvasons-gate-12.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 1772,
+  "h": 1181
+ },
+ {
+  "url": "https://pka.no/ntnu-elektrobygget",
+  "slug": "ntnu-elektrobygget",
+  "name": "NTNU Elektrobygget",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/ELA/_1200x900_crop_center-center_100_line/L1020288.jpg",
+  "img": "/img/prosjekter/ntnu-elektrobygget.webp",
+  "cats": [
+   "undervisning"
+  ],
+  "w": 4320,
+  "h": 3240
+ },
+ {
+  "url": "https://pka.no/nobs",
+  "slug": "nobs",
+  "name": "NOBS",
+  "place": "Stjørdal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/NOBS/_1200x800_crop_center-center_100_line/Statoil-5.jpg",
+  "img": "/img/prosjekter/nobs.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 6144,
+  "h": 4096
+ },
+ {
+  "url": "https://pka.no/voss-kulturhus",
+  "slug": "voss-kulturhus",
+  "name": "Voss Kulturhus",
+  "place": "Voss",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Voss-kulturhus/_1200x799_crop_center-center_100_line/eksterior2.jpg",
+  "img": "/img/prosjekter/voss-kulturhus.webp",
+  "cats": [
+   "kultur"
+  ],
+  "w": 1772,
+  "h": 1181
+ },
+ {
+  "url": "https://pka.no/fosslia-omsorgssenter",
+  "slug": "fosslia-omsorgssenter",
+  "name": "Fosslia Omsorgssenter",
+  "place": "Stjørdal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/_1200x900_crop_center-center_100_line/12_2022-12-21-123718_ysvq.jpg",
+  "img": "/img/prosjekter/fosslia-omsorgssenter.webp",
+  "cats": [
+   "helse",
+   "interior"
+  ],
+  "w": 4032,
+  "h": 3024
+ },
+ {
+  "url": "https://pka.no/ladebyhagen",
+  "slug": "ladebyhagen",
+  "name": "Ladebyhagen",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Ladebyhagen/_1200x775_crop_center-center_100_line/20191031_additional-round_cam-01_AUTUMN_r02.jpg",
+  "img": "/img/prosjekter/ladebyhagen.webp",
+  "cats": [
+   "bolig"
+  ],
+  "w": 2488,
+  "h": 1607
+ },
+ {
+  "url": "https://pka.no/miljøbygget",
+  "slug": "miljobygget",
+  "name": "Miljøbygget",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Miljøbygget/_1200x800_crop_center-center_100_line/PKA_Miljø_DSC0169.jpg",
+  "img": "/img/prosjekter/miljobygget.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 5087,
+  "h": 3392
+ },
+ {
+  "url": "https://pka.no/lilleby",
+  "slug": "lilleby",
+  "name": "Lilleby",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Lilleby/_1200x800_crop_center-center_100_line/Lilleby-9.jpg",
+  "img": "/img/prosjekter/lilleby.webp",
+  "cats": [
+   "bolig"
+  ],
+  "w": 3650,
+  "h": 2436
+ },
+ {
+  "url": "https://pka.no/st-olav-forsyningssenteret",
+  "slug": "st-olav-forsyningssenteret",
+  "name": "St. Olav Forsyningssenteret",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Forsyningssenteret/_1200x800_crop_center-center_100_line/Forsyningssenter-1.jpg",
+  "img": "/img/prosjekter/st-olav-forsyningssenteret.webp",
+  "cats": [
+   "helse",
+   "transformasjon"
+  ],
+  "w": 3361,
+  "h": 2243
+ },
+ {
+  "url": "https://pka.no/behovsanalyse-omsorg-orkdal",
+  "slug": "behovsanalyse-omsorg-orkdal",
+  "name": "Behovsanalyse Omsorg, Orkdal",
+  "place": "Fannrem",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Behovsanalyse-omsorg-orkdal/_1200x778_crop_center-center_100_line/skisse.jpg",
+  "img": "/img/prosjekter/behovsanalyse-omsorg-orkdal.webp",
+  "cats": [
+   "helse"
+  ],
+  "w": 2373,
+  "h": 1539
+ },
+ {
+  "url": "https://pka.no/pirsenteret",
+  "slug": "pirsenteret",
+  "name": "Pirsenteret",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Pirsenteret/_1200x675_crop_center-center_100_line/Pirsentret-11.jpg",
+  "img": "/img/prosjekter/pirsenteret.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 2682,
+  "h": 1510
+ },
+ {
+  "url": "https://pka.no/surnadal-kulturhus",
+  "slug": "surnadal-kulturhus",
+  "name": "Surnadal Kulturhus",
+  "place": "Surnadal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Surnadal-Kulturhus/_1200x799_crop_center-center_100_line/PKA_Surnedal_DSC2824.jpg",
+  "img": "/img/prosjekter/surnadal-kulturhus.webp",
+  "cats": [
+   "kultur"
+  ],
+  "w": 5921,
+  "h": 3947
+ },
+ {
+  "url": "https://pka.no/tangen-næringspark",
+  "slug": "tangen-naeringspark",
+  "name": "Tangen Næringspark",
+  "place": "Stjørdal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Tangen-Næringspark/_1200x800_crop_center-center_100_line/Tangen-3.jpg",
+  "img": "/img/prosjekter/tangen-naeringspark.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 3680,
+  "h": 2456
+ },
+ {
+  "url": "https://pka.no/pirbadet",
+  "slug": "pirbadet",
+  "name": "Pirbadet",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Pirbadet/_1200x757_crop_center-center_100_line/PKA_Pirbadet_DSC9348_web.jpg",
+  "img": "/img/prosjekter/pirbadet.webp",
+  "cats": [
+   "kultur"
+  ],
+  "w": 2000,
+  "h": 1262
+ },
+ {
+  "url": "https://pka.no/royal-garden",
+  "slug": "royal-garden",
+  "name": "Royal Garden",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/royal-garden/_1200x801_crop_center-center_100_line/PKA_RoyalGarden_DSC8809_web.jpg",
+  "img": "/img/prosjekter/royal-garden.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 2000,
+  "h": 1336
+ },
+ {
+  "url": "https://pka.no/medisinteknisk-forskningssenter",
+  "slug": "medisinteknisk-forskningssenter",
+  "name": "Medisinskteknisk Forskningssenter",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Medisinteknisk-Forskningssenter/_1200x800_crop_center-center_100_line/glassg.jpg",
+  "img": "/img/prosjekter/medisinteknisk-forskningssenter.webp",
+  "cats": [
+   "helse",
+   "undervisning"
+  ],
+  "w": 2091,
+  "h": 1394
+ },
+ {
+  "url": "https://pka.no/ørland-våtmarkssenter",
+  "slug": "orland-vatmarkssenter",
+  "name": "Ørland Våtmarkssenter",
+  "place": "Brekstad",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Ørland-Våtmarkssenter/_1200x1200_crop_center-center_100_line/2018097-skisse-våtmark-rev-D-Picture-2-komp.jpg",
+  "img": "/img/prosjekter/orland-vatmarkssenter.webp",
+  "cats": [
+   "kultur"
+  ],
+  "w": 2000,
+  "h": 2000
+ },
+ {
+  "url": "https://pka.no/dybdahls-veg",
+  "slug": "dybdahls-veg",
+  "name": "Dybdahls Veg",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Dybdahls-Veg/_1200x675_crop_center-center_100_line/Test4.jpg",
+  "img": "/img/prosjekter/dybdahls-veg.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 3840,
+  "h": 2160
+ },
+ {
+  "url": "https://pka.no/byåsveien-162-regulering",
+  "slug": "byasveien-162-regulering",
+  "name": "Byåsveien 162 - Regulering",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Byåsveien-162/_1200x751_crop_center-center_100_line/Vedlegg_4._3D_Illustrasjon_av_uterom_alt.1_og_3_og_alt_2_Page_1.jpg",
+  "img": "/img/prosjekter/byasveien-162-regulering.webp",
+  "cats": [
+   "bolig",
+   "regulering",
+   "naering"
+  ],
+  "w": 4840,
+  "h": 3030
+ },
+ {
+  "url": "https://pka.no/lilleby-b6-2-regulering",
+  "slug": "lilleby-b6-2-regulering",
+  "name": "Lilleby B6-2 Regulering",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Lilleby-B6-2-regulering/_1200x636_crop_center-center_100_line/Lilleby_B6-2.jpg",
+  "img": "/img/prosjekter/lilleby-b6-2-regulering.webp",
+  "cats": [
+   "bolig",
+   "regulering"
+  ],
+  "w": 2877,
+  "h": 1526
+ },
+ {
+  "url": "https://pka.no/levanger-brygge",
+  "slug": "levanger-brygge",
+  "name": "Levanger Brygge",
+  "place": "Levanger",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Levanger-Brygge/_1200x675_crop_center-center_100_line/EXT_Lbrygge_cafe0000.jpg",
+  "img": "/img/prosjekter/levanger-brygge.webp",
+  "cats": [
+   "bolig"
+  ],
+  "w": 3840,
+  "h": 2160
+ },
+ {
+  "url": "https://pka.no/gråmølna",
+  "slug": "gramolna",
+  "name": "Gråmølna",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Gråmølna/_1200x686_crop_center-center_100_line/gråmølna_2.jpg",
+  "img": "/img/prosjekter/gramolna.webp",
+  "cats": [
+   "kultur"
+  ],
+  "w": 1200,
+  "h": 686
+ },
+ {
+  "url": "https://pka.no/nidelven-terrasse",
+  "slug": "nidelven-terrasse",
+  "name": "Nidelven Terrasse",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Nidelven-Terrasse/_1200x663_crop_center-center_100_line/rekkehus-bakklandet-knudsen.jpg",
+  "img": "/img/prosjekter/nidelven-terrasse.webp",
+  "cats": [
+   "bolig"
+  ],
+  "w": 3243,
+  "h": 1794
+ },
+ {
+  "url": "https://pka.no/rosenborg-barnehage",
+  "slug": "rosenborg-barnehage",
+  "name": "Rosenborg Barnehage",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Rosenborg-barnehage/_1200x873_crop_center-center_100_line/Rosenborg-Park-01-2.jpg",
+  "img": "/img/prosjekter/rosenborg-barnehage.webp",
+  "cats": [
+   "interior",
+   "undervisning"
+  ],
+  "w": 3739,
+  "h": 2721
+ },
+ {
+  "url": "https://pka.no/hommelvik-stasjonsby",
+  "slug": "hommelvik-stasjonsby",
+  "name": "Hommelvik Stasjonsby",
+  "place": "Malvik",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Hommelvik-Stasjonsby/_1200x674_crop_center-center_100_line/Strandparken-sentral.jpg",
+  "img": "/img/prosjekter/hommelvik-stasjonsby.webp",
+  "cats": [
+   "bolig",
+   "regulering"
+  ],
+  "w": 2500,
+  "h": 1406
+ },
+ {
+  "url": "https://pka.no/sintef-energi-blakli",
+  "slug": "sintef-energi-blakli",
+  "name": "Sintef Energi Blakli",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Sintef-energi-blakli/_1200x677_crop_center-center_100_line/AC18-07.jpg",
+  "img": "/img/prosjekter/sintef-energi-blakli.webp",
+  "cats": [
+   "naering",
+   "undervisning"
+  ],
+  "w": 2653,
+  "h": 1498
+ },
+ {
+  "url": "https://pka.no/rindal-skimuseum",
+  "slug": "rindal-skimuseum",
+  "name": "Rindal Skimuseum",
+  "place": "Rindal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Rindal-skimuseum/_1200x800_crop_center-center_100_line/1.jpg",
+  "img": "/img/prosjekter/rindal-skimuseum.webp",
+  "cats": [
+   "kultur"
+  ],
+  "w": 4272,
+  "h": 2848
+ },
+ {
+  "url": "https://pka.no/vigtil-terrasse",
+  "slug": "vigtil-terrasse",
+  "name": "Vigtil Terrasse",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Vigtil-Terrasse/_1200x800_crop_center-center_100_line/cembrit_DSC6681.jpg",
+  "img": "/img/prosjekter/vigtil-terrasse.webp",
+  "cats": [
+   "bolig"
+  ],
+  "w": 1600,
+  "h": 1067
+ },
+ {
+  "url": "https://pka.no/surnadal-helsehus-1",
+  "slug": "surnadal-helsehus-1",
+  "name": "Surnadal Helsehus",
+  "place": "Surnadal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Surnadal-Helsehus/_1200x570_crop_center-center_100_line/Forside.jpg",
+  "img": "/img/prosjekter/surnadal-helsehus-1.webp",
+  "cats": [
+   "helse"
+  ],
+  "w": 3840,
+  "h": 1826
+ },
+ {
+  "url": "https://pka.no/statens-hus-fellesarealer",
+  "slug": "statens-hus-fellesarealer",
+  "name": "Statens Hus - Fellesarealer",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Statens-Hus/Statens-Hus-Trondheim-interiør/_1200x1600_crop_center-center_100_line/28661/image00002.jpg",
+  "img": "/img/prosjekter/statens-hus-fellesarealer.webp",
+  "cats": [
+   "interior",
+   "transformasjon"
+  ],
+  "w": 1536,
+  "h": 2048
+ },
+ {
+  "url": "https://pka.no/spiren-fertilitetssenter",
+  "slug": "spiren-fertilitetssenter",
+  "name": "Spiren Fertilitetsklinikk",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Spiren/_1200x800_crop_center-center_100_line/PKA_Spiren_DSC0991.jpg",
+  "img": "/img/prosjekter/spiren-fertilitetssenter.webp",
+  "cats": [
+   "interior"
+  ],
+  "w": 6000,
+  "h": 4000
+ },
+ {
+  "url": "https://pka.no/persaunet-helse-og-velferdssenter-1",
+  "slug": "persaunet-helse-og-velferdssenter-1",
+  "name": "Persaunet Helse- og Velferdssenter - Interiør",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Persaunet/_1200x794_crop_center-center_100_line/Persaunet-7.jpg",
+  "img": "/img/prosjekter/persaunet-helse-og-velferdssenter-1.webp",
+  "cats": [
+   "interior"
+  ],
+  "w": 3674,
+  "h": 2431
+ },
+ {
+  "url": "https://pka.no/nytt-barne-og-ungdomssjukehus-haukeland-1",
+  "slug": "nytt-barne-og-ungdomssjukehus-haukeland-1",
+  "name": "Nytt barne- og ungdomssjukehus Haukeland - Interiør",
+  "place": "Bergen",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/BUS/_768x512_crop_center-center_100_line/BUS.I.interiør.42.jpg",
+  "img": "/img/prosjekter/nytt-barne-og-ungdomssjukehus-haukeland-1.webp",
+  "cats": [
+   "interior"
+  ],
+  "w": 886,
+  "h": 591
+ },
+ {
+  "url": "https://pka.no/stortuva-barnehage-1",
+  "slug": "stortuva-barnehage-1",
+  "name": "Stortuva Barnehage - Løst inventar",
+  "place": "Ålvundeid",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Stortuva/_992x685_crop_center-center_100_line/korridor-barnehøyde.jpg",
+  "img": "/img/prosjekter/stortuva-barnehage-1.webp",
+  "cats": [
+   "interior"
+  ],
+  "w": 1042,
+  "h": 720
+ },
+ {
+  "url": "https://pka.no/leiv-eiriksson-senter",
+  "slug": "leiv-eiriksson-senter",
+  "name": "Leiv Eiriksson Senter",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Leiv-Eiriksson/_1200x726_crop_center-center_100_line/natt.jpg",
+  "img": "/img/prosjekter/leiv-eiriksson-senter.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 2937,
+  "h": 1777
+ },
+ {
+  "url": "https://pka.no/statoil-stjørdal",
+  "slug": "statoil-stjordal",
+  "name": "Equinor Stjørdal",
+  "place": "Stjørdal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Statoil-Stjørdal/_1200x1200_crop_center-center_100_line/Equinor_Stjørdal-9.jpg",
+  "img": "/img/prosjekter/statoil-stjordal.webp",
+  "cats": [
+   "naering"
+  ],
+  "w": 3307,
+  "h": 3307
+ },
+ {
+  "url": "https://pka.no/leangen-senterområde",
+  "slug": "leangen-senteromrade",
+  "name": "Leangen Senterområde",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Leangen-Senterområde/_1200x722_crop_center-center_100_line/Teknobygg-intervju-PerK.pdf.jpg",
+  "img": "/img/prosjekter/leangen-senteromrade.webp",
+  "cats": [
+   "regulering"
+  ],
+  "w": 3402,
+  "h": 2047
+ },
+ {
+  "url": "https://pka.no/olavshallen",
+  "slug": "olavshallen",
+  "name": "Olavshallen",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/Olavshallen/_992x786_crop_center-center_100_line/olavshallen-uke29.jpg",
+  "img": "/img/prosjekter/olavshallen.webp",
+  "cats": [
+   "kultur"
+  ],
+  "w": 2806,
+  "h": 2224
+ },
+ {
+  "url": "https://pka.no/loftesnesbrui",
+  "slug": "loftesnesbrui",
+  "name": "Loftesnesbrui",
+  "place": "Sogndal",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/_1200x900_crop_center-center_100_line/Loft-2.jpg",
+  "img": "/img/prosjekter/loftesnesbrui.webp",
+  "cats": [
+   "infrastruktur"
+  ],
+  "w": 4032,
+  "h": 3024
+ },
+ {
+  "url": "https://pka.no/tverrforbindelsen-hommelvik",
+  "slug": "tverrforbindelsen-hommelvik",
+  "name": "Tverrforbindelsen, Hommelvik",
+  "place": "Hommelvik, Malvik kommune.",
+  "src": "https://skogen2.fra1.digitaloceanspaces.com/pka/_1200x675_crop_center-center_100_line/fra-øst-skrå.jpg",
+  "img": "/img/prosjekter/tverrforbindelsen-hommelvik.webp",
+  "cats": [
+   "infrastruktur"
+  ],
+  "w": 1920,
+  "h": 1080
+ },
+ {
+  "url": "https://pka.no/statens-hus-steinkjer",
+  "slug": "statens-hus-steinkjer",
+  "name": "Statens Hus Steinkjer",
+  "place": "Steinkjer",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/_992x605_crop_center-center_100_line/StHusSteinkjer.jpg",
+  "img": "/img/prosjekter/statens-hus-steinkjer.webp",
+  "cats": [
+   "naering",
+   "transformasjon"
+  ],
+  "w": 1575,
+  "h": 961
+ },
+ {
+  "url": "https://pka.no/teknobyen-btr-5",
+  "slug": "teknobyen-btr-5",
+  "name": "Teknobyen BTR 5",
+  "place": "Trondheim",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Teknobyen-BTR-5/_1200x750_crop_center-center_100_line/Teknobyen-Torvet.jpg",
+  "img": "/img/prosjekter/teknobyen-btr-5.webp",
+  "cats": [
+   "naering",
+   "transformasjon",
+   "undervisning"
+  ],
+  "w": 4000,
+  "h": 2500
+ },
+ {
+  "url": "https://pka.no/stavne-aktivitetssenter",
+  "slug": "stavne-aktivitetssenter",
+  "name": "Stavne aktivitetssenter",
+  "place": "Osloveien 151b, Trondheim",
+  "src": "https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/Stavne/_1200x900_crop_center-center_100_line/Stavne-Aktivitetssenter-75.jpg",
+  "img": "/img/prosjekter/stavne-aktivitetssenter.webp",
+  "cats": [
+   "bolig",
+   "helse",
+   "interior"
+  ],
+  "w": 2721,
+  "h": 2041
+ }
+]

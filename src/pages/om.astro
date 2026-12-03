@@ -1,0 +1,268 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Isotype from '../components/Isotype.astro';
+
+const landmarks = ['Royal Garden Hotel', 'Olavskvartalet', 'Elvehavn Terrasse', 'Nidelven Terrasse', 'Pirbadet', 'Politihuset', 'Britannia Hotel', 'Persaunet helse- og velferdssenter'];
+const kompetanse = [
+  ['Arkitektur', 'Fra mulighetsstudie til ferdig bygg, i alle faser.'],
+  ['Interiørarkitektur', 'Rom, materialer og inventar som henger sammen med arkitekturen.'],
+  ['Samspill/samhandling', 'Tett samarbeid med andre fagområder og premissbærere.'],
+  ['Prosjekteringsledelse/SHA-koordinator', 'Styring av prosjekteringen og sikkerhet, helse og arbeidsmiljø.'],
+  ['Uavhengig kontroll', 'Kvalitetssikring av prosjektering og utførelse.'],
+  ['BREEAM NOR AP / svanemerke / bærekraftskoordinator', 'Rådgivning for sertifiserte og miljøvennlige bygg.'],
+  ['Seksjonering', 'Oppdeling av eiendom i seksjoner.'],
+  ['SØK', 'Ansvarlig søker i byggesaker.'],
+  ['Ombrukskartlegging', 'Kartlegging av materialer og bygningsdeler for gjenbruk.'],
+  ['Klimagassberegninger', 'Dokumentasjon av klimaavtrykk gjennom prosjektet.'],
+];
+const timeline = [
+  { y: '1978', t: 'Dragvoll, 1. byggetrinn', d: 'Per Knudsen leder arbeidet lokalt med NTNUs nye avdeling på Dragvoll.' },
+  { y: '1979', t: 'PKA ser dagens lys', d: 'Utbyggingen av Dragvoll videreføres i egen regi, i enighet med Statsbygg og Henning Larsens Tegnestue.' },
+  { y: '1988', t: 'Houen Fonds Diplom', d: 'Royal Garden Hotel, som medlem av CFKL arkitektgruppe.' },
+  { y: '1994', t: 'Houen Fonds Diplom – for andre gang', d: 'Medisinsk Teknisk Forskningssenter. Per Knudsen er en av få arkitekter som har mottatt diplomet to ganger.' },
+  { y: '2011', t: 'Miljøfyrtårn', d: 'PKA blir sertifisert, og jobber siden med kontinuerlig forbedring av egen drift.' },
+  { y: '2026', t: 'International Architecture Award', d: 'Glasblokkene i Bergen vinner i kategorien Hospitals/Medical Centers.' },
+];
+const awards = [
+  { p: 'Glasblokkene – BUS1/BUS2, Bergen', n: 'i samarbeid med KHR Architecture, Rambøll Arkitekter og Schønherr Landskab', a: ['International Architecture Award 2026 – vinner, Hospitals/Medical Centers', 'Nominert til Årets bygg 2024', 'European Healthcare Design Award 2024 – Highly recommended', 'Bergen kommunes arkitektur- og byformingspris'] },
+  { p: 'St. Olavs hospital – 1902-bygget og Forsyningssenteret', n: 'som medlem av Trondheimslaget', a: ['Byggeindustriens pris – Årets bygg 2008', 'Innovasjonsprisen for universell utforming 2014 – vinner og kategorivinner'] },
+  { p: 'Miljøbygget', a: ['Byggeindustriens pris – Årets bygg 2009'] },
+  { p: 'Øvre Singsakerslette', a: ['Trondheim kommunes byggeskikkpris 2009', 'Trondhjems Bys Vels pris 2009 – for bidrag i byutvikling'] },
+  { p: 'Politihuset i Trondheim', a: ['Århundrets bygg 2005'] },
+  { p: 'Medisinsk Teknisk Forskningssenter', a: ['Houen Fonds Diplom 1994'] },
+  { p: 'Telenor Fornebu', n: 'som medlem av NBBJ-HUS-PKA', a: ['The American Prize for Architecture', 'Norsk Lyspris'] },
+  { p: 'Royal Garden Hotel', n: 'som medlem av CFKL arkitektgruppe', a: ['Houen Fonds Diplom 1988', 'Eurostruct Press Award', 'Glassprisen', 'Betongtavlen', 'Trondhjems Bys Vels pris'] },
+];
+const reports = [
+  { y: '2025', u: 'https://rapportering.miljofyrtarn.no/stats/194795' },
+  { y: '2024', u: 'https://rapportering.miljofyrtarn.no/stats/177465' },
+  { y: '2023', u: 'https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/2023.pdf' },
+  { y: '2022', u: 'https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/2022.pdf' },
+  { y: '2021', u: 'https://skogen2.fra1.cdn.digitaloceanspaces.com/pka/2021.pdf' },
+];
+const toc = [['intro', 'Om PKA'], ['kompetanse', 'Kompetanse'], ['prosess', 'Fra A til Å'], ['historie', 'Historien'], ['miljo', 'Miljø'], ['priser', 'Priser']];
+---
+<Layout
+  title="Om PKA arkitekter – erfaring og glød siden 1979"
+  description="PKA arkitekter er et av de største arkitektkontorene nord for Dovre. Les om kompetansen, historien, miljøarbeidet og prisene våre."
+  current="om"
+  theme={{ bg: 'var(--sun)', fg: 'var(--ink)' }}
+>
+  <section class="o-hero">
+    <div class="wrap">
+      <nav class="crumbs t-sm reveal" aria-label="Brødsmuler"><a class="ul" href="/">Forside</a><span aria-hidden="true">/</span><span aria-current="page">Om</span></nav>
+      <h1 class="t-display red reveal reveal-d1">Velkommen <br />til PKA</h1>
+      <div class="o-hero-grid">
+        <p class="t-lg reveal reveal-d2">
+          {landmarks.map((l, i) => <><span class="lm">{l}</span>{i < landmarks.length - 1 ? ', ' : '. '}</>)}
+          Siden oppstarten i 1979 har Per Knudsen Arkitektkontor vært med på å forme det moderne Trondheim med bærekraftige og nyskapende rom som folk kan vokse og trives i.
+        </p>
+        <nav class="toc reveal reveal-d3" aria-label="På denne siden">
+          <p class="eyebrow">På denne siden</p>
+          <ol>{toc.map(([id, l], i) => <li><a href={`#${id}`}><span class="num">{String(i + 1).padStart(2, '0')}</span><span class="ul">{l}</span></a></li>)}</ol>
+        </nav>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="media o-hero-img reveal"><img src="/img/om-3.webp" alt="Tre arkitekter i PKA diskuterer tegninger ved et arbeidsbord" width="1200" height="799" /></div>
+    </div>
+  </section>
+
+  <section id="intro" class="section o-intro">
+    <div class="wrap grid">
+      <blockquote class="t-xl red quote reveal">«Vi gjennomfører det vi lover, og ønsker at kunden skal sitte igjen med en følelse av å få mer enn forventet.»</blockquote>
+      <div class="o-intro-text">
+        <p class="t-md reveal">Vi ønsker kort sagt å berike omgivelsene våre.</p>
+        <p class="reveal">Selv om vi er et av de største arkitektkontorene nord for Dovre og har beina godt plantet på trøndersk jord, har det vært naturlig for vårt internasjonale team å løfte blikket opp og ut. De mer enn 40 kreative hodene i PKA har jobbet med prosjekter fra Alta i nord til Oman i sør.</p>
+        <p class="reveal">PKA-teamet kan love deg høy faglig kvalitet fra start til mål. Vi har lang erfaring og bred kunnskap innenfor planleggings- og arkitektfaget, inkludert høy teknisk kompetanse. Vi ligger i front når det gjelder miljø- og ressursvennlig prosjektering, og ønsker å løfte samarbeidspartnere – oppdragsgivere, entreprenører og tekniske rådgivere – til å ta modige og visjonære valg.</p>
+      </div>
+      <div class="media o-intro-img reveal"><img src="/img/om-1.webp" alt="Kolleger i PKA jobber sammen rundt et bord med nettbrett og skisser" loading="lazy" width="1100" height="691" /></div>
+    </div>
+  </section>
+
+  <section id="kompetanse" class="section o-komp on-dark">
+    <div class="iso-bg k-iso"><Isotype /></div>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="t-xxl k-title reveal">Kompetanse&shy;områder</h2>
+        <p class="t-md k-lead reveal">Ti fagfelt under ett tak – slik at helheten blir ivaretatt.</p>
+      </div>
+      <ul class="k-grid">
+        {kompetanse.map(([t, d], i) => (
+          <li class="reveal">
+            <span class="num k-n">{String(i + 1).padStart(2, '0')}</span>
+            <h3 class="t-md">{t}</h3>
+            <p class="t-sm k-d">{d}</p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section id="prosess" class="section o-proc">
+    <div class="wrap grid">
+      <div class="proc-text">
+        <p class="eyebrow reveal">Fra A til Å</p>
+        <h2 class="t-xl red reveal reveal-d1">Fra idé til virkelighet, fra regulering til ferdig bygg.</h2>
+        <p class="reveal">Arkitektkontoret vårt er med i hele prosessen, fra konsept til detalj. I tillegg til mulighetsstudier og arealplanlegging har vi lang erfaring med prosjektering og gjennomføring av mange typer bygg, i alle faser.</p>
+        <p class="reveal">Godt samspill er viktig for oss, og vi ser verdien av å samarbeide med andre fagområder og premissbærere i prosjektene. Vi jobber både med store, komplekse og små bygg, nybygg og gjenbruk i form av ombygging og transformasjon.</p>
+        <a href="/prosjekter" class="btn btn--ink reveal">Se prosjektene våre <span class="arr">→</span></a>
+      </div>
+      <div class="proc-imgs">
+        <div class="media reveal"><img src="/img/om-4.webp" alt="Interiørarkitekter i PKA vurderer materialprøver" loading="lazy" width="1200" height="756" /></div>
+        <div class="media reveal reveal-d2"><img src="/img/om-2.webp" alt="Arkitekt i PKA jobber med en 3D-modell på skjerm" loading="lazy" width="1200" height="799" /></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="historie" class="section o-hist">
+    <div class="wrap grid">
+      <div class="hist-side">
+        <h2 class="t-xxl red reveal">Litt om historien vår</h2>
+        <figure class="hist-fig reveal">
+          <div class="media"><img src="/img/dragvoll.webp" alt="Gata på Dragvoll – det innglassede gateløpet på NTNU Dragvoll" loading="lazy" width="576" height="704" /></div>
+          <figcaption class="t-sm muted">Gata på Dragvoll. 40 år seinere er anlegget like bærekraftig.</figcaption>
+        </figure>
+      </div>
+      <ol class="tl">
+        {timeline.map((e) => (
+          <li class="reveal">
+            <span class="num tl-y t-lg">{e.y}</span>
+            <div><h3 class="t-md">{e.t}</h3><p class="muted">{e.d}</p></div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section id="miljo" class="section o-miljo">
+    <div class="wrap grid">
+      <div class="media m-img reveal"><img src="/img/miljofyrtarn.webp" alt="Brodert Miljøfyrtårn-pute i vinduskarmen på PKA sitt kontor" loading="lazy" width="1100" height="825" /></div>
+      <div class="m-body">
+        <p class="eyebrow reveal">Miljø</p>
+        <h2 class="t-xl reveal reveal-d1">Miljøfyrtårn siden 2011</h2>
+        <p class="reveal">Vi jobber med kontinuerlig forbedring av miljøaspekter knyttet til vår drift. Har du innspill eller tilbakemelding på miljøarbeidet vårt? Send oss gjerne en e-post – det gir oss nyttig innsikt i hvilke behov og forventninger dere har til PKA arkitekter i årene fremover.</p>
+        <a class="ul t-md reveal" href="mailto:pka@pka.no?subject=Innspill til miljøarbeidet">pka@pka.no →</a>
+        <div class="reports reveal">
+          <p class="eyebrow">Klima- og miljørapporter</p>
+          <ul>{reports.map((r) => <li><a href={r.u} target="_blank" rel="noopener"><span>Rapport PKA {r.y}</span><span aria-hidden="true">↗</span></a></li>)}</ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="priser" class="section o-priser">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="t-xxl red reveal">Priser</h2>
+        <p class="t-md pr-lead reveal">Diplom fra A. C. Houens fond regnes som en av Norges fremste utmerkelser innen arkitektur og byggeskikk.</p>
+      </div>
+      <ul class="pr-list">
+        {awards.map((a) => (
+          <li class="reveal">
+            <div class="pr-p"><h3 class="t-md">{a.p}</h3>{a.n && <p class="t-sm muted">{a.n}</p>}</div>
+            <ul class="pr-a">{a.a.map((x) => <li>{x}</li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="o-cta">
+    <div class="wrap grid cta-in">
+      <figure class="cta-img"><div class="media"><img src="/img/per-knudsen.webp" alt="Arkitekt Per Knudsen, grunnleggeren av PKA" loading="lazy" width="800" height="1000" /></div><figcaption class="t-sm cap"><span>Per Knudsen</span><span class="muted">Grunnlegger, arkitekt</span></figcaption></figure>
+      <div class="cta-body">
+        <h2 class="t-xxl reveal">La oss skape noe som varer.</h2>
+        <p class="t-md reveal">Prosjekthenvendelser: Axel Kristoffersen, daglig leder.</p>
+        <div class="cta-links reveal">
+          <a href="mailto:ak@pka.no" class="btn btn--solid">ak@pka.no <span class="arr">→</span></a>
+          <a href="tel:+4790867477" class="btn btn--ghost">(+47) 908 67 477</a>
+        </div>
+        <p class="t-sm muted reveal">Besøk oss i Brattørgata 5, 7010 Trondheim.</p>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .red { color: var(--red); }
+  .crumbs { display: flex; gap: .6rem; margin-bottom: 2rem; opacity: .8; }
+
+  .o-hero { padding-top: calc(var(--header-h) + clamp(2rem, 5vw, 4rem)); padding-bottom: clamp(3rem, 6vw, 5rem); }
+  .o-hero-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(2rem, 6vw, 7rem); margin-block: clamp(2rem, 4vw, 3.5rem); align-items: start; }
+  .lm { color: var(--red); }
+  .toc ol { margin-top: 1rem; border-top: 1px solid rgba(1,1,23,.2); }
+  .toc a { display: flex; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid rgba(1,1,23,.2); transition: padding .35s var(--ease); }
+  .toc a:hover { padding-left: .5rem; }
+  .toc a:hover .ul { background-size: 100% 1px; }
+  .toc .num { opacity: .55; font-size: .85rem; padding-top: .15rem; }
+  .o-hero-img { aspect-ratio: 21 / 9; border-radius: calc(var(--radius) * 1.4); }
+
+  .o-intro { background: var(--krem); color: var(--navy); }
+  .quote { grid-column: 1 / span 8; margin: 0 0 clamp(2.5rem, 5vw, 4rem); }
+  .o-intro-text { grid-column: 1 / span 5; display: grid; gap: 1.25rem; align-content: start; }
+  .o-intro-img { grid-column: 7 / span 6; aspect-ratio: 16 / 10; }
+
+  .o-komp { position: relative; overflow: hidden; background: var(--navy); color: var(--krem); }
+  .k-iso { width: min(70vw, 760px); aspect-ratio: 1; right: -12vw; top: -14%; color: var(--pink); opacity: .08; }
+  .k-title { color: var(--pink); hyphens: manual; }
+  .k-lead { max-width: 28ch; }
+  .k-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: rgba(249,205,205,.2); border: 1px solid rgba(249,205,205,.2); border-radius: var(--radius); overflow: hidden; position: relative; }
+  .k-grid li { background: var(--navy); padding: 1.5rem 1.25rem 2rem; display: grid; gap: .75rem; align-content: start; min-height: 220px; transition: background .35s var(--ease), color .35s; }
+  .k-grid li:hover { background: var(--pink); color: var(--navy); }
+  .k-n { color: var(--pink); font-size: .85rem; transition: color .35s; }
+  .k-grid li:hover .k-n { color: var(--navy); }
+  .k-d { opacity: .72; }
+
+  .o-proc { background: var(--krem); color: var(--navy); }
+  .proc-text { grid-column: 1 / span 5; display: grid; gap: 1.25rem; align-content: start; }
+  .proc-imgs { grid-column: 7 / span 6; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .proc-imgs .media { aspect-ratio: 3 / 4; }
+  .proc-imgs .media:last-child { margin-top: 20%; }
+  .btn--ink { justify-self: start; margin-top: .5rem; }
+  .btn--ink:hover { background: var(--navy); color: var(--pink); border-color: var(--navy); }
+
+  .o-hist { background: var(--sun); }
+  .hist-side { grid-column: 1 / span 4; display: grid; gap: 2.5rem; align-content: start; }
+  .hist-fig .media { aspect-ratio: 4 / 5; }
+  .hist-fig figcaption { padding-top: .75rem; }
+  .tl { grid-column: 6 / span 7; border-top: 1px solid rgba(1,1,23,.2); }
+  .tl li { display: grid; grid-template-columns: 8rem 1fr; gap: 1.5rem; padding: 1.75rem 0; border-bottom: 1px solid rgba(1,1,23,.2); }
+  .tl-y { color: var(--red); }
+  .tl p { margin-top: .4rem; max-width: 52ch; }
+
+  .o-miljo { background: var(--mint); color: var(--navy); }
+  .m-img { grid-column: 1 / span 6; aspect-ratio: 4 / 3; }
+  .m-body { grid-column: 8 / span 5; display: grid; gap: 1.25rem; align-content: start; }
+  .reports { margin-top: 1.5rem; }
+  .reports ul { margin-top: .75rem; border-top: 1px solid rgba(11,44,79,.2); }
+  .reports a { display: flex; justify-content: space-between; padding: .75rem 0; border-bottom: 1px solid rgba(11,44,79,.2); transition: padding .35s var(--ease); }
+  .reports a:hover { padding-inline: .5rem; }
+
+  .o-priser { background: var(--sun); }
+  .pr-lead { max-width: 34ch; }
+  .pr-list { border-top: 1px solid rgba(1,1,23,.2); }
+  .pr-list > li { display: grid; grid-template-columns: 5fr 7fr; gap: 2rem; padding: 1.5rem 0; border-bottom: 1px solid rgba(1,1,23,.2); transition: background .3s; }
+  .pr-a li { display: flex; gap: .75rem; padding: .2rem 0; }
+  .pr-a li::before { content: ''; flex: none; width: .5rem; height: .5rem; border-radius: 50%; background: var(--red); margin-top: .55em; }
+
+  .o-cta { background: var(--sky); color: var(--navy); padding-block: clamp(4rem, 8vw, 7rem); }
+  .cta-img { grid-column: 1 / span 4; }
+  .cta-img .media { aspect-ratio: 4 / 5; }
+  .cap { display: flex; justify-content: space-between; padding-top: .8rem; }
+  .cta-body { grid-column: 6 / span 7; display: grid; gap: 1.5rem; align-content: center; }
+  .cta-links { display: flex; gap: .75rem; flex-wrap: wrap; }
+
+  @media (max-width: 1100px) { .k-grid { grid-template-columns: repeat(2, 1fr); } .k-grid li { min-height: 0; } }
+  @media (max-width: 900px) {
+    .o-hero-grid { grid-template-columns: 1fr; }
+    .o-hero-img { aspect-ratio: 4 / 3; }
+    .quote, .o-intro-text, .o-intro-img, .proc-text, .proc-imgs, .hist-side, .tl, .m-img, .m-body, .cta-img, .cta-body { grid-column: 1 / -1; }
+    .o-intro-img, .proc-imgs, .tl, .m-body, .cta-body { margin-top: 2.5rem; }
+    .hist-fig { max-width: 420px; }
+    .tl li { grid-template-columns: 5rem 1fr; }
+    .pr-list > li { grid-template-columns: 1fr; gap: .75rem; }
+    .cta-img { max-width: 360px; }
+  }
+  @media (max-width: 560px) { .k-grid { grid-template-columns: 1fr; } }
+</style>

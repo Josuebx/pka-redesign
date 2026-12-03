@@ -1,0 +1,35 @@
+---
+import categories from '../data/categories.json';
+interface Props {
+  project: { slug: string; name: string; place: string; img: string; cats: string[]; w: number; h: number };
+  index?: number;
+  href?: string;
+  eager?: boolean;
+}
+const { project: p, index, href = `/prosjekter?p=${p.slug}`, eager = false } = Astro.props;
+const catName = categories.find((c) => c.slug === p.cats[0])?.name;
+---
+<a href={href} class="pcard hover-zoom" data-open={p.slug}>
+  <div class="media" style="aspect-ratio: var(--ar, 4 / 3)">
+    <img src={p.img} alt={`${p.name}, ${p.place}`} loading={eager ? 'eager' : 'lazy'} decoding="async" width="1100" height="733" />
+  </div>
+  <div class="pmeta">
+    {index !== undefined && <span class="num pidx">{String(index).padStart(2, '0')}</span>}
+    <div class="ptext">
+      <h3 class="pname"><span class="ul">{p.name}</span></h3>
+      <p class="pplace"><i>{p.place}</i>{catName && <span class="pcat"> · {catName}</span>}</p>
+    </div>
+    <span class="parr" aria-hidden="true">↗</span>
+  </div>
+</a>
+<style>
+  .pcard { display: block; }
+  .pmeta { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: start; padding-top: .9rem; }
+  .pidx { font-size: .8rem; opacity: .6; padding-top: .3rem; min-width: 1.6rem; }
+  .pname { font-size: clamp(1.05rem, 1.35vw, 1.35rem); line-height: 1.25; letter-spacing: -0.01em; }
+  .pplace { opacity: .72; font-size: .9rem; margin-top: .15rem; }
+  .parr { width: 36px; height: 36px; border-radius: 50%; border: 1px solid currentColor; display: grid; place-items: center; font-size: .9rem; opacity: 0; transform: translateX(-6px); transition: opacity .35s var(--ease), transform .35s var(--ease), background .3s, color .3s; }
+  .pcard:hover .parr, .pcard:focus-visible .parr { opacity: 1; transform: none; background: var(--navy); color: var(--pink); border-color: var(--navy); }
+  .pcard:hover .ul, .pcard:focus-visible .ul { background-size: 100% 1px; }
+  @media (hover: none) { .parr { opacity: 1; transform: none; } }
+</style>
